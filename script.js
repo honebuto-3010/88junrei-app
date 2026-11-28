@@ -213,3 +213,19 @@ document.getElementById("close-map-btn").addEventListener("click", function () {
     modal.style.display = "none";   // モーダルを非表示
     document.body.style.overflow = ""; // スクロール解除
 });
+
+// =========================================
+// タイトル画面：タップで鑑賞モード切り替え
+// =========================================
+document.addEventListener("click", function(e) {
+    const homeScreen = document.getElementById("screen-home");
+    // タイトル画面以外を表示しているときは反応させない
+    if (!homeScreen || homeScreen.style.display === "none") return;
+
+    // ボタン・ナビ・地図モーダル内をタップしたときは反応させない
+    if (e.target.closest("button, a, .map-open-btn, .bottom-nav, .nav-item, .fullscreen-map")) {
+        return;
+    }
+
+    document.body.classList.toggle("zen-mode");
+});
