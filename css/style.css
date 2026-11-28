@@ -679,3 +679,43 @@ body {
     opacity: 0.85;
     margin-bottom: 2px;
 }
+/* =========================================
+   タイトル画面：鑑賞モード（UIフェード切り替え）
+   ========================================= */
+.brand-logo,
+.home-header,
+.map-open-btn,
+.bottom-nav {
+    transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 鑑賞モードONのとき：ボタンとナビを静かに非表示 */
+body.zen-mode .brand-logo,
+body.zen-mode .home-header {
+    opacity: 0;
+    transform: translateY(-12px);
+    pointer-events: none;
+}
+
+body.zen-mode .map-open-btn,
+body.zen-mode .bottom-nav {
+    opacity: 0;
+    transform: translateY(14px);
+    pointer-events: none;
+}
+
+/* 鑑賞モード中だけ画面最下部に極薄で出る復帰サイン */
+body.zen-mode::after {
+    content: "画面タップでメニュー表示 / Tap to show menu";
+    position: fixed;
+    bottom: calc(18px + env(safe-area-inset-bottom));
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.72rem;
+    color: rgba(240, 248, 255, 0.48);
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 900;
+}
