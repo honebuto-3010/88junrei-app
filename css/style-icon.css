@@ -103,7 +103,7 @@ body {
     background: rgba(255, 255, 255, 0.06);
 }
 
-/* 黒ガラスラベル（日本語・縦書き印章） */
+/* 深い藍色ガラスラベル（日本語・縦書き印章） */
 .goshuin-label {
     position: absolute;
     top: 50%;
@@ -113,12 +113,13 @@ body {
     align-items: center;
     justify-content: center;
     gap: 5px;
-    background: rgba(0, 0, 0, 0.62);
+    background: rgba(12, 26, 48, 0.78);
     padding: 7px 8px;
     border-radius: 7px;
-    border: 1px solid rgba(255, 255, 255, 0.35);
-    backdrop-filter: blur(3px);
-    -webkit-backdrop-filter: blur(3px);
+    border: 1px solid rgba(135, 206, 250, 0.42);
+    box-shadow: 0 4px 12px rgba(5, 15, 35, 0.4);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
     white-space: nowrap;
 }
 
@@ -144,12 +145,13 @@ body {
 
 /* 英語ラベル（アイコンの下に別枠・全カードで幅統一） */
 .temple-en {
-    background: rgba(0, 0, 0, 0.58);
+    background: rgba(12, 26, 48, 0.78);
     padding: 6px 8px;
     border-radius: 8px;
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    backdrop-filter: blur(2px);
-    -webkit-backdrop-filter: blur(2px);
+    border: 1px solid rgba(135, 206, 250, 0.38);
+    box-shadow: 0 4px 12px rgba(5, 15, 35, 0.35);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
 
     display: flex;
     flex-direction: column;
