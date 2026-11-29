@@ -726,18 +726,3 @@ body.zen-mode .pc-nav {
     transform: translateY(14px);
     pointer-events: none;
 }
-
-/* 鑑賞モード中だけ画面最下部に極薄で出る復帰サイン */
-body.zen-mode::after {
-    content: "画面タップでメニュー表示 / Tap to show menu";
-    position: fixed;
-    bottom: calc(18px + env(safe-area-inset-bottom));
-    left: 50%;
-    transform: translateX(-50%);
-    font-size: 0.72rem;
-    color: rgba(240, 248, 255, 0.48);
-    letter-spacing: 0.06em;
-    white-space: nowrap;
-    pointer-events: none;
-    z-index: 900;
-}
