@@ -217,15 +217,13 @@ document.getElementById("close-map-btn").addEventListener("click", function () {
 // =========================================
 // タイトル画面：タップで鑑賞モード切り替え
 // =========================================
-document.addEventListener("click", function(e) {
+document.addEventListener("click", function (e) {
     const homeScreen = document.getElementById("screen-home");
     // タイトル画面以外を表示しているときは反応させない
     if (!homeScreen || homeScreen.style.display === "none") return;
-
     // ボタン・ナビ・地図モーダル内をタップしたときは反応させない
-    if (e.target.closest("button, a, .map-open-btn, .bottom-nav, .nav-item, .fullscreen-map")) {
+    if (e.target.closest("button, a, .map-open-btn, .mobile-bottom-nav, .pc-nav, .mobile-header, .fullscreen-map")) {
         return;
     }
-
     document.body.classList.toggle("zen-mode");
 });
