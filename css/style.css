@@ -699,27 +699,29 @@ body {
     opacity: 0.85;
     margin-bottom: 2px;
 }
+
 /* =========================================
    タイトル画面：鑑賞モード（UIフェード切り替え）
    ========================================= */
-.brand-logo,
-.home-header,
+.mobile-header,
 .map-open-btn,
-.bottom-nav {
+.mobile-bottom-nav,
+.pc-nav {
     transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1),
                 transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* 鑑賞モードONのとき：ボタンとナビを静かに非表示 */
-body.zen-mode .brand-logo,
-body.zen-mode .home-header {
+/* 鑑賞モードONのとき：上部ヘッダーを静かに非表示 */
+body.zen-mode .mobile-header {
     opacity: 0;
     transform: translateY(-12px);
     pointer-events: none;
 }
 
+/* 鑑賞モードONのとき：ボタンと下部ナビを静かに非表示 */
 body.zen-mode .map-open-btn,
-body.zen-mode .bottom-nav {
+body.zen-mode .mobile-bottom-nav,
+body.zen-mode .pc-nav {
     opacity: 0;
     transform: translateY(14px);
     pointer-events: none;
